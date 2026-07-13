@@ -1,0 +1,21 @@
+{
+  "vocab_size": 49152,
+  "block_size": 8192,
+  "n_layer": 32,
+  "n_head": 15,
+  "n_kv_head": 5,
+  "n_embd": 960,
+  "intermediate_size": 2560,
+  "rms_norm_eps": 1e-06,
+  "rope_theta": 100000.0,
+  "dropout": 0.0,
+  "bos_token_id": 1,
+  "eos_token_id": 2,
+  "pad_token_id": 0,
+  "model_type": "llama",
+  "architectures": [
+    "ASNAForCausalLM"
+  ],
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.x"
+}
